@@ -1,9 +1,21 @@
 #!/usr/bin/python3.10
+"""Command Quest - Display command-line arguments.
+
+This exercise demonstrates basic command-line argument handling and parsing.
+"""
 
 import sys
 
 
 def CommandQuest(arguments) -> None:
+    """Display information about command-line arguments.
+
+    Args:
+        arguments: List of command-line arguments from sys.argv.
+
+    Raises:
+        ValueError: When no arguments are provided (only program name).
+    """
     try:
         print("=== Command Quest ===")
         if len(arguments) < 2:
